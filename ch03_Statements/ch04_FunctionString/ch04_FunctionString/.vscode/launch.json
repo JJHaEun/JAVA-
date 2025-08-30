@@ -1,0 +1,42 @@
+{
+    // IntelliSense를 사용하여 가능한 특성에 대해 알아보세요.
+    // 기존 특성에 대한 설명을 보려면 가리킵니다.
+    // 자세한 내용을 보려면 https://go.microsoft.com/fwlink/?linkid=830387을(를) 방문하세요.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "EventoddNumbersV2",
+            "request": "launch",
+            "mainClass": "com.yudoung80.java.ch04.EventoddNumbersV2",
+            "projectName": "ch04_FunctionString_aebc9087"
+        },
+        {
+            "type": "java",
+            "name": "EventOddNumbersV1",
+            "request": "launch",
+            "mainClass": "com.yudoung80.java.ch04.EventOddNumbersV1",
+            "projectName": "ch04_FunctionString_aebc9087"
+        },
+        {
+            "type": "java",
+            "name": "InputArgs",
+            "request": "launch",
+            "mainClass": "com.yudoung80.java.ch04.InputArgs",
+            "projectName": "ch04_FunctionString_aebc9087"
+        },
+        {
+            "type": "java",
+            "name": "Launch with Arguments Prompt",
+            "request": "launch",
+            "mainClass": "",
+            "args": "${command:SpecifyProgramArgs}"
+        },
+        {
+            "type": "java",
+            "name": "Lanch Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
